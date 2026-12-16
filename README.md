@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070708,55:7F1D1D,100:D91E26&height=210&section=header&text=Varshil%20Shah&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Webmaster%20%40%20IEEE%20SB%20DA-IICT%20%7C%20Full-Stack%2C%203D%20WebGL%20%26%20AI%20Systems&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070708,55:7F1D1D,100:D91E26&height=210&section=header&text=Varshil%20Shah&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Webmaster%20%40%20IEEE%20SB%20DA-IICT%20%7C%20Full-Stack%2C%203D%20WebGL%20and%20AI%20Systems&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
 <br>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=21&duration=2600&pause=900&color=EF233C&center=true&vCenter=true&width=640&lines=Webmaster+%40+IEEE+Student+Branch+DA-IICT;Full-Stack+Engineering+%26+3D+WebGL+Experiences;LangGraph+AI+Workflows+%26+PostgreSQL+Systems)](https://git.io/typing-svg)
