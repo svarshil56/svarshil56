@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:070708,55:7F1D1D,100:D91E26&height=210&section=header&text=Varshil%20Shah&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Webmaster%20%40%20IEEE%20SB%20DA-IICT%20%7C%20Full-Stack%2C%203D%20WebGL%20and%20AI%20Systems&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
 <br>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=21&duration=2600&pause=900&color=EF233C&center=true&vCenter=true&width=640&lines=Webmaster+%40+IEEE+Student+Branch+DA-IICT;Full-Stack+Engineering+%26+3D+WebGL+Experiences;LangGraph+AI+Workflows+%26+PostgreSQL+Systems)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=21&duration=2600&pause=900&color=EF233C&center=true&vCenter=true&width=640&lines=Webmaster+%40+IEEE+Student+Branch+DA-IICT;Full-Stack+Engineering+%26+3D+WebGL+Experiences;Hybrid+RAG+%26+LangGraph+AI+Systems)](https://git.io/typing-svg)
 
 <br>
 
@@ -64,36 +64,46 @@ B.Tech Computer Science student at **Dhirubhai Ambani University (DA-IICT)** · 
 
 <table>
 <tr>
-<td width="50%" valign="top" align="center">
+<td width="33%" valign="top" align="center">
 
 **i.FEST 2026 — Astral Continuum**
 <br>
-<sub>Official Flagship Tech &amp; Cultural Fest Portal &middot; IEEE SB DA-IICT</sub>
+<sub>Flagship Tech &amp; Cultural Fest Portal</sub>
 <br><br>
-Scroll-synchronized Three.js &amp; GLSL shaders, 27-event platform, Vercel serverless APIs &amp; Neon PostgreSQL handling **23,000+ visitors**, **157,000+ views**, and **30,000+ registrations**.
+Three.js &amp; GLSL shaders, 27-event platform, Vercel APIs &amp; Neon PostgreSQL handling **23K+ visitors**, **157K+ views**, and **30K+ registrations**.
 <br><br>
-<img src="https://img.shields.io/badge/Next.js_%2F_React-0D0D10?style=flat-square&logo=nextdotjs&logoColor=white"/> <img src="https://img.shields.io/badge/Three.js-0D0D10?style=flat-square&logo=threedotjs&logoColor=EF233C"/> <img src="https://img.shields.io/badge/PostgreSQL-0D0D10?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/GSAP-0D0D10?style=flat-square&logo=greensock&logoColor=EF233C"/>
+<img src="https://img.shields.io/badge/Next.js_%2F_React-0D0D10?style=flat-square&logo=nextdotjs&logoColor=white"/> <img src="https://img.shields.io/badge/Three.js-0D0D10?style=flat-square&logo=threedotjs&logoColor=EF233C"/> <img src="https://img.shields.io/badge/PostgreSQL-0D0D10?style=flat-square&logo=postgresql&logoColor=white"/>
 <br><br>
 <a href="https://www.ifest26.in"><img src="https://img.shields.io/badge/Live_Site-D91E26?style=flat-square&logo=vercel&logoColor=white"/></a>
 
 </td>
-<td width="50%" valign="top" align="center">
+<td width="33%" valign="top" align="center">
 
 **कVaच (KAVACH)**
 <br>
-<sub>AI Software Project Health &amp; Risk Intelligence Platform &middot; Team OpenTirZ</sub>
+<sub>AI Project Health &amp; Risk Analyzer</sub>
 <br><br>
-7-layer FastAPI backend, GitHub HMAC-SHA256 webhooks across 17 MongoDB collections, **5 deterministic indicators**, **11-node LangGraph V3** pipeline, xhtml2pdf reports &amp; 4-service Docker stack.
+7-layer FastAPI backend, HMAC webhooks across 17 MongoDB collections, **5 deterministic indicators**, **11-node LangGraph V3** &amp; Docker stack.
 <br><br>
-<img src="https://img.shields.io/badge/FastAPI-0D0D10?style=flat-square&logo=fastapi&logoColor=EF233C"/> <img src="https://img.shields.io/badge/MongoDB-0D0D10?style=flat-square&logo=mongodb&logoColor=white"/> <img src="https://img.shields.io/badge/LangGraph-0D0D10?style=flat-square&logo=langchain&logoColor=EF233C"/> <img src="https://img.shields.io/badge/Docker-0D0D10?style=flat-square&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-0D0D10?style=flat-square&logo=fastapi&logoColor=EF233C"/> <img src="https://img.shields.io/badge/MongoDB-0D0D10?style=flat-square&logo=mongodb&logoColor=white"/> <img src="https://img.shields.io/badge/LangGraph-0D0D10?style=flat-square&logo=langchain&logoColor=EF233C"/>
 <br><br>
 <a href="https://kavach-frontend-61js.onrender.com/"><img src="https://img.shields.io/badge/Live_Demo-D91E26?style=flat-square&logo=render&logoColor=white"/></a> <a href="https://github.com/OpenTirZ/Ai-Software-Project-Health-and-Risk-Analyzer"><img src="https://img.shields.io/badge/GitHub-0D0D10?style=flat-square&logo=github&logoColor=white"/></a>
 
 </td>
-</tr>
-</table>
+<td width="33%" valign="top" align="center">
 
-<table>
+**i.FEST SAARTHI**
+<br>
+<sub>Hybrid RAG &amp; SQL Festival Companion</sub>
+<br><br>
+Next.js 15 &amp; FastAPI uniting **Hybrid RAG** (Qdrant 3072-D Gemini + BM25 + RRF), OCR over **25 PDFs**, allowlisted Neon SQL (**31,192** rows) &amp; Clerk auth.
+<br><br>
+<img src="https://img.shields.io/badge/Next.js_15-0D0D10?style=flat-square&logo=nextdotjs&logoColor=white"/> <img src="https://img.shields.io/badge/Hybrid_RAG-0D0D10?style=flat-square&labelColor=D91E26"/> <img src="https://img.shields.io/badge/Neon_Postgres-0D0D10?style=flat-square&logo=postgresql&logoColor=white"/>
+<br><br>
+<a href="https://ifestsaarthi.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-D91E26?style=flat-square&logo=vercel&logoColor=white"/></a> <a href="https://github.com/svarshil56/ifestsaarthi"><img src="https://img.shields.io/badge/GitHub-0D0D10?style=flat-square&logo=github&logoColor=white"/></a>
+
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top" align="center">
 
